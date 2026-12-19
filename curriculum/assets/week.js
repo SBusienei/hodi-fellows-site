@@ -337,20 +337,22 @@ function projectList() {
       el("h3", "", project.name),
       el("p", "project-what", `${project.what} · ${project.stack}`),
       el("p", "", project.note),
-      links,
     );
+    if (project.starters?.length) {
+      item.append(el("p", "project-starters-label", "Issues to look at"));
+      const starters = el("ul", "project-starters");
+      for (const [label, url] of project.starters) {
+        const li = el("li");
+        li.append(createExternalLink(label, url));
+        starters.append(li);
+      }
+      item.append(starters);
+    }
+    item.append(links);
     list.append(item);
   }
   section.append(list);
   return section;
-}
-function weekMeta(step) {
-  const meta = el("p", "week-meta");
-  for (const part of [step.dates, step.hours])
-    if (part) meta.append(el("span", "", part));
-  if (step.light) meta.append(el("span", "light-tag", "Light week"));
-  meta.hidden = !meta.children.length;
-  return meta;
 }
 function overview() {
   $("step-label").textContent = "Fellows curriculum";
@@ -365,7 +367,6 @@ function overview() {
     card.append(
       el("span", "eyebrow", `Week ${step.number} · ${stepStatus(step)}`),
       el("h2", "", step.title),
-      weekMeta(step),
       el("p", "", step.goal),
     );
     item.append(card);
@@ -382,7 +383,6 @@ function detail() {
   $("step-label").textContent = `Week ${number} of ${course.steps.length}`;
   $("step-title").textContent = title;
   $("step-goal").textContent = goal;
-  $("step-goal").after(weekMeta(current));
   if (current.light && current.lightNote)
     $("guides").append(el("p", "notice light-note", current.lightNote));
   const initial =

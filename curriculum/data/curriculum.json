@@ -1068,7 +1068,21 @@
       "stack": "Python, Django",
       "issues": "https://github.com/shamash92/KuraZetu/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22good%20first%20issue%22",
       "guide": "https://github.com/shamash92/KuraZetu",
-      "note": "Small and very active, with many pull requests merged recently. A good size for a first outside PR."
+      "note": "Small and very active, with many pull requests merged recently. A good size for a first outside PR.",
+      "starters": [
+        [
+          "#460 Remove the card inside a card on the public results page",
+          "https://github.com/shamash92/KuraZetu/issues/460"
+        ],
+        [
+          "#243 Dark-mode launch screens use an inverted light palette",
+          "https://github.com/shamash92/KuraZetu/issues/243"
+        ],
+        [
+          "#493 Search historical results in the admin by constituency and aspirant",
+          "https://github.com/shamash92/KuraZetu/issues/493"
+        ]
+      ]
     },
     {
       "name": "Oppia",
@@ -1076,7 +1090,13 @@
       "stack": "Python, Angular",
       "issues": "https://github.com/oppia/oppia/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22good%20first%20issue%22",
       "guide": "https://github.com/oppia/oppia/wiki",
-      "note": "Many unassigned beginner issues and a clear onboarding wiki. A Google Summer of Code organisation."
+      "note": "Many unassigned beginner issues and a clear onboarding wiki. A Google Summer of Code organisation.",
+      "starters": [
+        [
+          "#18729 Contributor stats should be updated when removing a lesson",
+          "https://github.com/oppia/oppia/issues/18729"
+        ]
+      ]
     },
     {
       "name": "Kolibri",
@@ -1084,7 +1104,17 @@
       "stack": "Python, Django, Vue",
       "issues": "https://github.com/learningequality/kolibri/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22help%20wanted%22",
       "guide": "https://github.com/learningequality/kolibri",
-      "note": "Setup takes a while, so start it in Week 4. Comment on an issue before you begin."
+      "note": "Setup takes a while, so start it in Week 4. Comment on an issue before you begin.",
+      "starters": [
+        [
+          "#15865 Raise CommandError instead of tracebacks for malformed management command input",
+          "https://github.com/learningequality/kolibri/issues/15865"
+        ],
+        [
+          "#15995 Read each job once in the tasks API and return 404 for a missing job",
+          "https://github.com/learningequality/kolibri/issues/15995"
+        ]
+      ]
     },
     {
       "name": "Zulip",
@@ -1092,7 +1122,13 @@
       "stack": "Python, Django, TypeScript",
       "issues": "https://github.com/zulip/zulip/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22help%20wanted%22",
       "guide": "https://zulip.readthedocs.io/en/latest/contributing/contributing.html",
-      "note": "Excellent contributor guide; read all of it first, including its rules about tools. Maintainers expect a careful, well-tested PR."
+      "note": "Excellent contributor guide; read all of it first, including its rules about tools. Maintainers expect a careful, well-tested PR.",
+      "starters": [
+        [
+          "#34985 Only a few emojis can be set for user status with plain-text emoji theme",
+          "https://github.com/zulip/zulip/issues/34985"
+        ]
+      ]
     },
     {
       "name": "Open Food Facts",
@@ -1100,7 +1136,17 @@
       "stack": "Perl, JavaScript",
       "issues": "https://github.com/openfoodfacts/openfoodfacts-server/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22good%20first%20issue%22",
       "guide": "https://github.com/openfoodfacts/openfoodfacts-server",
-      "note": "Many beginner issues. Runs with Docker. Good if you want to read an unfamiliar language."
+      "note": "Many beginner issues. Runs with Docker. Good if you want to read an unfamiliar language.",
+      "starters": [
+        [
+          "#7503 NEW DESIGN - We should try to display cards when JavaScript is disabled",
+          "https://github.com/openfoodfacts/openfoodfacts-server/issues/7503"
+        ],
+        [
+          "#3595 There is no way to tell that the country will be auto-added if you upload from es.pro.off.org",
+          "https://github.com/openfoodfacts/openfoodfacts-server/issues/3595"
+        ]
+      ]
     },
     {
       "name": "CircuitVerse",
@@ -1108,7 +1154,17 @@
       "stack": "Ruby on Rails, JavaScript",
       "issues": "https://github.com/CircuitVerse/CircuitVerse/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22good%20first%20issue%22",
       "guide": "https://github.com/CircuitVerse/CircuitVerse",
-      "note": "Connects to your computer architecture classes. A Google Summer of Code organisation."
+      "note": "Connects to your computer architecture classes. A Google Summer of Code organisation.",
+      "starters": [
+        [
+          "#5827 Migrate Pagination To View Component",
+          "https://github.com/CircuitVerse/CircuitVerse/issues/5827"
+        ],
+        [
+          "#5801 Feature - Migrate Team Section Card to View Component",
+          "https://github.com/CircuitVerse/CircuitVerse/issues/5801"
+        ]
+      ]
     },
     {
       "name": "JupyterLab",
@@ -1116,7 +1172,17 @@
       "stack": "TypeScript, Python",
       "issues": "https://github.com/jupyterlab/jupyterlab/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22good%20first%20issue%22",
       "guide": "https://jupyterlab.readthedocs.io/en/latest/developer/contributing.html",
-      "note": "Large project; pick a narrow, well-described issue."
+      "note": "Large project; pick a narrow, well-described issue.",
+      "starters": [
+        [
+          "#6443 Add \"directory\" field to the package.json repository field",
+          "https://github.com/jupyterlab/jupyterlab/issues/6443"
+        ],
+        [
+          "#12178 Output font size not changing for code cells",
+          "https://github.com/jupyterlab/jupyterlab/issues/12178"
+        ]
+      ]
     },
     {
       "name": "BeeWare Toga",
@@ -1124,7 +1190,13 @@
       "stack": "Python",
       "issues": "https://github.com/beeware/toga/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22good%20first%20issue%22",
       "guide": "https://github.com/beeware/toga",
-      "note": "Very welcoming to first-time contributors. Few open beginner issues, so check early."
+      "note": "Very welcoming to first-time contributors. Few open beginner issues, so check early.",
+      "starters": [
+        [
+          "#2805 Add API to control spell checkers and other platform-provided text input assistants",
+          "https://github.com/beeware/toga/issues/2805"
+        ]
+      ]
     },
     {
       "name": "Python Developer's Guide",
@@ -1132,7 +1204,13 @@
       "stack": "Documentation (reStructuredText)",
       "issues": "https://github.com/python/devguide/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22good%20first%20issue%22",
       "guide": "https://devguide.python.org/",
-      "note": "A documentation fix is a real contribution. Good if your issue elsewhere falls through."
+      "note": "A documentation fix is a real contribution. Good if your issue elsewhere falls through.",
+      "starters": [
+        [
+          "#931 Improve the \"Making Good PRs\" section",
+          "https://github.com/python/devguide/issues/931"
+        ]
+      ]
     },
     {
       "name": "OpenMRS",
@@ -1143,5 +1221,5 @@
       "note": "Issues live on Jira, not GitHub. You need an OpenMRS ID and must request ticket access first, which can take days, so start in Week 4. Look for unassigned 'intro' tickets."
     }
   ],
-  "projectsIntro": "These projects had unassigned beginner issues in December 2026. Issues get taken quickly, so check the link, read the contributing guide, and ask before you start. Agree with your group so no more than two or three fellows pick the same project. A project not on this list is fine too, if you can run it."
+  "projectsIntro": "These projects had unassigned beginner issues on 19 December 2026, and some issues to look at are linked below. Issues get taken quickly: open the issue, check nobody has claimed it or opened a pull request, read the contributing guide, and comment before you start. Agree with your group so no more than two or three fellows pick the same project. A project not on this list is fine too, if you can run it."
 }
