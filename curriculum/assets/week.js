@@ -316,6 +316,34 @@ function renderWeekOneIntro() {
   return section;
 }
 
+function projectList() {
+  const section = el("section", "project-list");
+  section.id = "projects";
+  section.append(el("h2", "", "Where to find an outside issue"));
+  if (course.projectsIntro) section.append(el("p", "", course.projectsIntro));
+  const list = el("ul", "project-cards");
+  for (const project of course.projects) {
+    const item = el("li", "card project-card");
+    const links = el("p", "project-links");
+    for (const [label, url] of [
+      ["Beginner issues", project.issues],
+      ["Contributing guide", project.guide],
+    ]) {
+      const anchor = createExternalLink(label, url);
+      anchor.setAttribute("aria-label", `${project.name}: ${label}`);
+      links.append(anchor);
+    }
+    item.append(
+      el("h3", "", project.name),
+      el("p", "project-what", `${project.what} · ${project.stack}`),
+      el("p", "", project.note),
+      links,
+    );
+    list.append(item);
+  }
+  section.append(list);
+  return section;
+}
 function weekMeta(step) {
   const meta = el("p", "week-meta");
   for (const part of [step.dates, step.hours])
@@ -371,6 +399,8 @@ function detail() {
       section.append(renderTask(task, task === initial));
     $("guides").append(section);
   }
+  if (current.showProjects && course.projects?.length)
+    $("guides").append(projectList());
   $("handin-link").hidden = !handins[number];
   if (current.shareNote)
     $("guides").append(el("p", "notice", current.shareNote));

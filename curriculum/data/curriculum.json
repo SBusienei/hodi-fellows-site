@@ -780,28 +780,12 @@
             [
               "Kolibri developer guide",
               "https://kolibri-dev.readthedocs.io/en/develop/"
-            ],
-            [
-              "Shortlist: Kura Zetu (Python/Django civic tech)",
-              "https://github.com/shamash92/KuraZetu/issues"
-            ],
-            [
-              "Shortlist: Kolibri (offline learning, Python)",
-              "https://github.com/learningequality/kolibri/issues?q=is%3Aopen+label%3A%22help+wanted%22"
-            ],
-            [
-              "Shortlist: Oppia (education, Python)",
-              "https://github.com/oppia/oppia/issues?q=is%3Aopen+label%3A%22good+first+issue%22"
-            ],
-            [
-              "Shortlist: Zulip (chat, Python/Django)",
-              "https://github.com/zulip/zulip/issues?q=is%3Aopen+label%3A%22help+wanted%22"
             ]
           ],
           "steps": [
             [
               "Read before choosing",
-              "Start with the shortlist below or a project you already use. Read its README, contribution guide, code of conduct and recent issues, and check whether it has rules about automated or tool-generated contributions. Choose a project whose tools you can run and a small problem you understand."
+              "Start with the project list on this page or a project you already use. Read its README, contribution guide, code of conduct and recent issues, and check whether it has rules about automated or tool-generated contributions. Choose a project whose tools you can run and a small problem you understand."
             ],
             [
               "Check the claim rules",
@@ -815,7 +799,8 @@
           "doneWhen": "You have an outside issue URL and have claimed it according to that project's workflow.",
           "time": "45 min"
         }
-      ]
+      ],
+      "showProjects": true
     },
     {
       "number": 5,
@@ -879,7 +864,8 @@
           "doneWhen": "You have two different PR URLs: the outside project's PR and the cohort PR updating your fellows entry.",
           "time": "45 min"
         }
-      ]
+      ],
+      "showProjects": true
     },
     {
       "number": 6,
@@ -1074,5 +1060,88 @@
     }
   ],
   "completion": "You complete Hodi Fellows when you have: your Week 1 pull request and review, a fellows-page fix with a test, two reviews, a pull request to an outside project (merged or not), your Medium story and your group's demo.",
-  "workRule": "Submit your own work: you must be able to explain every line, and say in your pull request if you used any tools."
+  "workRule": "Submit your own work: you must be able to explain every line, and say in your pull request if you used any tools.",
+  "projects": [
+    {
+      "name": "Kura Zetu",
+      "what": "Open-source election results tallying tool",
+      "stack": "Python, Django",
+      "issues": "https://github.com/shamash92/KuraZetu/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22good%20first%20issue%22",
+      "guide": "https://github.com/shamash92/KuraZetu",
+      "note": "Small and very active, with many pull requests merged recently. A good size for a first outside PR."
+    },
+    {
+      "name": "Oppia",
+      "what": "Free interactive lessons for learners",
+      "stack": "Python, Angular",
+      "issues": "https://github.com/oppia/oppia/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22good%20first%20issue%22",
+      "guide": "https://github.com/oppia/oppia/wiki",
+      "note": "Many unassigned beginner issues and a clear onboarding wiki. A Google Summer of Code organisation."
+    },
+    {
+      "name": "Kolibri",
+      "what": "Offline learning platform for schools without internet",
+      "stack": "Python, Django, Vue",
+      "issues": "https://github.com/learningequality/kolibri/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22help%20wanted%22",
+      "guide": "https://github.com/learningequality/kolibri",
+      "note": "Setup takes a while, so start it in Week 4. Comment on an issue before you begin."
+    },
+    {
+      "name": "Zulip",
+      "what": "Open-source team chat",
+      "stack": "Python, Django, TypeScript",
+      "issues": "https://github.com/zulip/zulip/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22help%20wanted%22",
+      "guide": "https://zulip.readthedocs.io/en/latest/contributing/contributing.html",
+      "note": "Excellent contributor guide; read all of it first, including its rules about tools. Maintainers expect a careful, well-tested PR."
+    },
+    {
+      "name": "Open Food Facts",
+      "what": "Open database of food products",
+      "stack": "Perl, JavaScript",
+      "issues": "https://github.com/openfoodfacts/openfoodfacts-server/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22good%20first%20issue%22",
+      "guide": "https://github.com/openfoodfacts/openfoodfacts-server",
+      "note": "Many beginner issues. Runs with Docker. Good if you want to read an unfamiliar language."
+    },
+    {
+      "name": "CircuitVerse",
+      "what": "Digital logic circuit simulator for learning",
+      "stack": "Ruby on Rails, JavaScript",
+      "issues": "https://github.com/CircuitVerse/CircuitVerse/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22good%20first%20issue%22",
+      "guide": "https://github.com/CircuitVerse/CircuitVerse",
+      "note": "Connects to your computer architecture classes. A Google Summer of Code organisation."
+    },
+    {
+      "name": "JupyterLab",
+      "what": "The notebook editor used in data science",
+      "stack": "TypeScript, Python",
+      "issues": "https://github.com/jupyterlab/jupyterlab/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22good%20first%20issue%22",
+      "guide": "https://jupyterlab.readthedocs.io/en/latest/developer/contributing.html",
+      "note": "Large project; pick a narrow, well-described issue."
+    },
+    {
+      "name": "BeeWare Toga",
+      "what": "Write native apps in Python",
+      "stack": "Python",
+      "issues": "https://github.com/beeware/toga/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22good%20first%20issue%22",
+      "guide": "https://github.com/beeware/toga",
+      "note": "Very welcoming to first-time contributors. Few open beginner issues, so check early."
+    },
+    {
+      "name": "Python Developer's Guide",
+      "what": "The guide for contributing to Python itself",
+      "stack": "Documentation (reStructuredText)",
+      "issues": "https://github.com/python/devguide/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee%20label%3A%22good%20first%20issue%22",
+      "guide": "https://devguide.python.org/",
+      "note": "A documentation fix is a real contribution. Good if your issue elsewhere falls through."
+    },
+    {
+      "name": "OpenMRS",
+      "what": "Open-source medical records system used in clinics",
+      "stack": "Java, React",
+      "issues": "https://openmrs.atlassian.net/wiki/spaces/docs/pages/25477022/Getting+Started+as+a+Developer",
+      "guide": "https://openmrs.atlassian.net/wiki/spaces/docs/pages/25477022/Getting+Started+as+a+Developer",
+      "note": "Issues live on Jira, not GitHub. You need an OpenMRS ID and must request ticket access first, which can take days, so start in Week 4. Look for unassigned 'intro' tickets."
+    }
+  ],
+  "projectsIntro": "These projects had unassigned beginner issues in December 2026. Issues get taken quickly, so check the link, read the contributing guide, and ask before you start. Agree with your group so no more than two or three fellows pick the same project. A project not on this list is fine too, if you can run it."
 }
