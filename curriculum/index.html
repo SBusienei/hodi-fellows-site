@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Six practical weeks from your first fellows pull request to sharing your open-source work."
+    />
+    <meta name="theme-color" content="#DCEBFF" />
+    <title>Curriculum | Hodi Fellows</title>
+    <link rel="icon" type="image/png" href="assets/brand/square-logo.png" />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script type="module" src="assets/week.js"></script>
+  </head>
+  <body class="curriculum">
+    <a class="skip-link" href="#main">Skip to learning materials</a>
+    <header class="week-hero">
+      <div class="container">
+        <nav class="week-toolbar" aria-label="Curriculum navigation">
+          <a class="brand" href="/"
+            ><span class="logo" data-icon="door"></span>Hodi Fellows</a
+          >
+          <a id="overview-link" class="button secondary" href="week.html">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="m10 5-7 7 7 7M3 12h18" />
+            </svg>
+            <span class="back-label">Back to overview</span>
+          </a>
+        </nav>
+        <div class="week-heading">
+          <div>
+            <p class="eyebrow" id="step-label">Fellows curriculum</p>
+            <h1 id="step-title" tabindex="-1">Your learning path</h1>
+            <p id="step-goal" class="lead">
+              From your first cohort pull request to a story you can share.
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main id="main" class="container section week-layout">
+      <p id="storage-error" class="notice error" role="alert" hidden></p>
+      <p id="load-error" class="notice error" role="alert" hidden></p>
+      <noscript
+        ><p class="notice">
+          Enable JavaScript for interactive guides and ticks, or
+          <a href="data/curriculum.json">read the course data</a>.
+        </p></noscript
+      >
+      <nav id="roadmap" aria-label="Choose a curriculum week" hidden></nav>
+      <section
+        id="progress"
+        class="card progress-card"
+        aria-labelledby="progress-title"
+        hidden
+      >
+        <h2 id="progress-title">My progress</h2>
+        <p id="progress-count" class="progress-number"></p>
+        <a id="handin-link" href="#handin">Homework</a>
+        <progress
+          id="progress-bar"
+          max="1"
+          value="0"
+          aria-label="Core deliverables completed"
+        ></progress>
+        <p id="progress-summary" role="status"></p>
+      </section>
+      <div id="week-intro"></div>
+      <div id="guides"></div>
+    </main>
+    <footer class="container footer week-footer">
+      <a id="previous" class="button secondary" hidden></a>
+      <a href="/">Home</a>
+      <a id="next" class="button primary" hidden></a>
+    </footer>
+  </body>
+</html>
