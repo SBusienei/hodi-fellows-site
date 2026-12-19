@@ -30,6 +30,8 @@ jobs:
           mkdir -p "$RUNNER_TEMP/public-site"
           cp index.html privacy.html config.js "$RUNNER_TEMP/public-site/"
           cp -R assets "$RUNNER_TEMP/public-site/assets"
+          # Unlisted, noindex curriculum (built in the private cohort repo).
+          if [ -d curriculum ]; then cp -R curriculum "$RUNNER_TEMP/public-site/curriculum"; fi
       - name: Get the fellows page source
         uses: actions/checkout@v5
         with:

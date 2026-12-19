@@ -1,0 +1,96 @@
+{
+  "title": "Week 1: adding my card to the Hodi Fellows page",
+  "scenes": [
+    {
+      "title": "Let's add my card",
+      "eyebrow": "ONE CONTRIBUTION",
+      "caption": "I want to add my profile card to the Hodi Fellows page. Here’s the path I use, from reading the shared guide to asking for a review.",
+      "cards": [
+        { "title": "The project", "detail": "hodifellows/fellows" },
+        { "title": "My change", "detail": "One profile card" },
+        { "title": "The result", "detail": "A reviewed PR" }
+      ],
+      "note": "One contribution · From issue to review"
+    },
+    {
+      "title": "Read the shared guide",
+      "eyebrow": "START WITH ISSUE #2",
+      "caption": "I open Issue #2 and follow its instructions. It’s the shared guide for everyone, so I leave it open. Then I create my own Add myself issue for my card.",
+      "cards": [
+        { "title": "Issue #2", "detail": "Shared guide · Leave open" },
+        { "title": "My issue", "detail": "My own task" },
+        { "title": "My issue number", "detail": "Use it in my PR" }
+      ],
+      "note": "Read #2 → open your own issue"
+    },
+    {
+      "title": "Get the project running",
+      "eyebrow": "MAKE A WORKING COPY",
+      "caption": "I open hodifellows/fellows. If I can’t push to it yet, I fork it and clone my fork. I run the tests and build before editing, so I know whether the starting point works.",
+      "cards": [
+        { "title": "Fork", "detail": "If you need your own copy" },
+        { "title": "Clone", "detail": "Work on your computer" },
+        { "title": "Test and build", "detail": "Check the starting point" }
+      ],
+      "note": "Fork → clone → test → build"
+    },
+    {
+      "title": "Make one small change",
+      "eyebrow": "WORK ON A BRANCH",
+      "caption": "I create a branch, copy fellows/_template.yaml to fellows/MY-USERNAME.yaml, and fill in my card. Then I rebuild the page and check that my card and links look right.",
+      "cards": [
+        { "title": "New branch", "detail": "Keep my change separate" },
+        { "title": "My profile file", "detail": "fellows/MY-USERNAME.yaml" },
+        { "title": "Local preview", "detail": "Check the card and links" }
+      ],
+      "note": "Edit → build → preview"
+    },
+    {
+      "title": "Explain the change in my PR",
+      "eyebrow": "ASK FOR REVIEW",
+      "caption": "In my pull request, I explain what I changed and what I checked. If my own issue were #14, I would write “Closes #14”. I would not write “Closes #2”.",
+      "cards": [
+        { "title": "What changed?", "detail": "Name my profile file" },
+        { "title": "What I checked", "detail": "Tests, build, preview" },
+        { "title": "My issue", "detail": "Closes #14 · Example only" }
+      ],
+      "note": "A PR proposes a change; it doesn’t merge it"
+    },
+    {
+      "title": "What happens after review?",
+      "eyebrow": "FOLLOW THE PROJECT",
+      "caption": "A maintainer reviews the PR and may ask me to update it. If it’s merged, GitHub closes my own issue. Issue #2 stays open as the guide for the next fellow.",
+      "cards": [
+        { "title": "Feedback", "detail": "Read and respond" },
+        { "title": "Updated PR", "detail": "Push fixes to the branch" },
+        { "title": "Merged", "detail": "My own issue closes" }
+      ],
+      "note": "The project maintainer decides whether to merge"
+    },
+    {
+      "title": "Leave a useful peer review",
+      "eyebrow": "CHECK ONE REAL THING",
+      "caption": "On a groupmate’s PR, I open Files changed and click their portfolio link. It goes to a 404, so I comment with the link I tried and what happened. Then I submit my review.",
+      "cards": [
+        {
+          "title": "Open Files changed",
+          "detail": "See what the author edited"
+        },
+        { "title": "Try one link", "detail": "Check what really happens" },
+        { "title": "Submit review", "detail": "Explain what I found" }
+      ],
+      "note": "A useful review says what I checked"
+    },
+    {
+      "title": "Share the links with my group",
+      "eyebrow": "WEEK 1 WRAP-UP",
+      "caption": "I post four links in the shared group chat: my GitHub profile, my own issue, my pull request, and the review I submitted for a groupmate.",
+      "cards": [
+        { "title": "My profile", "detail": "GitHub profile link" },
+        { "title": "My change", "detail": "Issue and pull request" },
+        { "title": "My review", "detail": "Groupmate’s PR" }
+      ],
+      "note": "One group chat message · Four links"
+    }
+  ]
+}

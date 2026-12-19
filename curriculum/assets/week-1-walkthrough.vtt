@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.000
+I want to add my profile card to the Hodi Fellows page. Here’s the path I use, from reading the shared guide to asking for a review.
+
+00:00:10.400 --> 00:00:20.400
+I open Issue #2 and follow its instructions. It’s the shared guide for everyone, so I leave it open. Then I create my own Add myself issue for my card.
+
+00:00:20.800 --> 00:00:30.800
+I open hodifellows/fellows. If I can’t push to it yet, I fork it and clone my fork. I run the tests and build before editing, so I know whether the starting point works.
+
+00:00:31.200 --> 00:00:41.200
+I create a branch, copy fellows/_template.yaml to fellows/MY-USERNAME.yaml, and fill in my card. Then I rebuild the page and check that my card and links look right.
+
+00:00:41.600 --> 00:00:51.600
+In my pull request, I explain what I changed and what I checked. If my own issue were #14, I would write “Closes #14”. I would not write “Closes #2”.
+
+00:00:52.000 --> 00:01:02.000
+A maintainer reviews the PR and may ask me to update it. If it’s merged, GitHub closes my own issue. Issue #2 stays open as the guide for the next fellow.
+
+00:01:02.400 --> 00:01:12.400
+On a groupmate’s PR, I open Files changed and click their portfolio link. It goes to a 404, so I comment with the link I tried and what happened. Then I submit my review.
+
+00:01:12.800 --> 00:01:22.800
+I post four links in the shared group chat: my GitHub profile, my own issue, my pull request, and the review I submitted for a groupmate.
+
+00:01:23.200 --> 00:01:27.200
+Start with the shared guide. Open your own issue, make one change, and ask for review.
