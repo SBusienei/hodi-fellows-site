@@ -236,6 +236,8 @@ function renderWeekOneIntro() {
       "From the shared guide to your own pull request and a useful peer review.",
     ),
   );
+  /* Hidden for now: the walkthrough video has no sound. Remove this comment
+     wrapper to bring it back.
   const video = el("video", "week-video");
   video.controls = true;
   video.preload = "none";
@@ -263,6 +265,7 @@ function renderWeekOneIntro() {
     document.createTextNode(" · "),
     link("Download the video", "assets/week-1-walkthrough.webm"),
   );
+  */
 
   const interactiveHeading = el("h3", "", "See the issue example");
   section.append(interactiveHeading);
