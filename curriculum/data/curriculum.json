@@ -32,6 +32,14 @@
           "why": "When I click your name on a pull request, what can I try? Give me a project to explore and a sentence about the part you built.",
           "links": [
             [
+              "Real example: GitHub's own student profile README tutorial",
+              "https://github.com/github-education-resources/launchpad-profile-readme"
+            ],
+            [
+              "Optional: a decorated style (stats and visuals, keep it light)",
+              "https://towardsdatascience.com/build-a-stunning-readme-for-your-github-profile-9b80434fe5d7"
+            ],
+            [
               "Configure two-factor authentication",
               "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication"
             ],
