@@ -15,15 +15,8 @@ export const config = Object.freeze({
 
 export const programme = Object.freeze({
   phases: [
-    { number: 1, title: "Foundations and practice", firstWeek: 1, lastWeek: 4 },
-    {
-      number: 2,
-      title: "Open-source contributions",
-      firstWeek: 5,
-      lastWeek: 8,
-    },
-    { number: 3, title: "Showcase and next steps", firstWeek: 9, lastWeek: 12 },
+    { number: 1, title: "Cohort 1: six-week programme", firstWeek: 1, lastWeek: 6 },
   ],
   reviewNotice:
-    "After Phase 1, we pause to review what worked and improve what did not. Phases 2 and 3 are planned, subject to review and organiser capacity, not guaranteed. Later dates and the length of the pause will be confirmed before fellows commit to the next phase.",
+    "After Cohort 1, we review what worked and improve what did not before planning the next cohort. Dates for any future cohort will be shared on LinkedIn.",
 });
