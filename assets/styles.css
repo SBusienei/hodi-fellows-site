@@ -1123,6 +1123,30 @@ aside a {
     padding-inline: 12px;
   }
 }
+/* Phones: hero buttons share one row; stack again on very narrow screens. */
+@media (max-width: 600px) {
+  .hero .actions {
+    flex-wrap: nowrap;
+    gap: 10px;
+  }
+  .hero .actions .button {
+    flex: 1 1 0;
+    min-width: 0;
+    margin-bottom: 0;
+    padding-inline: 10px;
+    font-size: 15px;
+    white-space: nowrap;
+  }
+}
+@media (max-width: 340px) {
+  .hero .actions {
+    flex-wrap: wrap;
+  }
+  .hero .actions .button {
+    flex: 1 1 100%;
+    white-space: normal;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

@@ -1,4 +1,4 @@
-import { config, programme } from "../config.js?v=cohort1-20261228";
+import { config, programme } from "../config.js?v=cohort1-20261229";
 import { icon } from "./icons.js";
 import { createConfiguredLink } from "./ui.js";
 
