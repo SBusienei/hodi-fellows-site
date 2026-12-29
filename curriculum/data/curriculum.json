@@ -13,7 +13,7 @@
       "url": ""
     },
     "checkin": {
-      "label": "Mid-programme check-in form",
+      "label": "Friday check-in form",
       "url": ""
     }
   },
@@ -21,10 +21,8 @@
     {
       "number": 1,
       "title": "Git and GitHub",
-      "dates": "4–8 January",
-      "hours": "About 4 hours",
-      "goal": "Polish your GitHub profile, add your card to the fellows project in a pull request, and review a groupmate’s change.",
-      "shareNote": "When you finish, post four links in the shared group chat: your GitHub profile, your own add-myself issue, your pull request, and the review you left for a groupmate.",
+      "goal": "Polish your GitHub profile, add your card to the fellows project in a pull request, and review another fellow’s change.",
+      "shareNote": "When you finish, post four links in the shared chat: your GitHub profile, your own add-myself issue, your pull request, and the review you left for another fellow.",
       "tasks": [
         {
           "id": "profile",
@@ -59,7 +57,7 @@
             ],
             [
               "Introduce yourself in the README",
-              "Your profile README is the front page; a project link is the invitation. A good link tells readers what they’ll find before they click."
+              "Your profile README lives in a public repository named exactly your username (for example amani-otieno/amani-otieno). GitHub shows it at the top of github.com/your-username. It is the front page; a project link is the invitation."
             ],
             [
               "Find the shared fellows project",
@@ -261,7 +259,7 @@
             ],
             [
               "Open the pull request",
-              "Target hodifellows/fellows:main, even if your branch is in a fork. Complete its PR template in your own words. Write Closes #YOUR-ISSUE-NUMBER for your personal add-myself issue and optionally Refs #2 for the guide; never Closes #2. Request a groupmate's review, then follow the lead's review. Push corrections to this same branch."
+              "Target hodifellows/fellows:main, even if your branch is in a fork. Complete its PR template in your own words. Write Closes #YOUR-ISSUE-NUMBER for your personal add-myself issue and optionally Refs #2 for the guide; never Closes #2. Ask another fellow to review it, then follow the lead's review. Push corrections to this same branch."
             ]
           ],
           "codeTitle": "Example branch workflow (edit your file after switching branches)",
@@ -330,7 +328,7 @@
         },
         {
           "id": "peer-review",
-          "title": "Review one groupmate's pull request",
+          "title": "Review another fellow's pull request",
           "why": "A useful review tells the author what you checked. A thumbs-up alone doesn't tell them whether the page still works.",
           "links": [
             [
@@ -341,7 +339,7 @@
           "steps": [
             [
               "Compare the change with the issue",
-              "Open a groupmate's PR and read Files changed. Check that only the intended entry changed and that its links open."
+              "Open another fellow's PR and read Files changed. Check that only the intended entry changed and that its links open."
             ],
             [
               "Leave a specific observation",
@@ -354,7 +352,7 @@
           ],
           "tryIt": [
             {
-              "do": "Open the pull request list, choose a groupmate's PR and click Files changed. Count the files and open every link they added. Expected: you can say 'only fellows/NAME.yaml changed' or name the extra files.",
+              "do": "Open the pull request list, choose another fellow's PR and click Files changed. Count the files and open every link they added. Expected: you can say 'only fellows/NAME.yaml changed' or name the extra files.",
               "read": [
                 [
                   "Michael Lynch: How to Do Code Reviews Like a Human",
@@ -375,22 +373,172 @@
               "do": "Click 'Review changes', choose Comment (Approve only if you checked it works) and click Submit review. Open the Conversation tab. Expected: your review appears and is not Pending. Copy its link."
             }
           ],
-          "doneWhen": "One groupmate can open your submitted review and see a concrete check, question or correction.",
+          "doneWhen": "The author can open your submitted review and see a concrete check, question or correction.",
           "time": "30 min"
         }
       ]
     },
     {
       "number": 2,
-      "title": "Your work page and first fix",
-      "dates": "11–15 January",
-      "hours": "About 4 hours",
-      "goal": "Publish a simple page that shows your CS work, then choose a fellows issue, fix it with a test and explain your reasoning in the pull request.",
+      "title": "Read real open source and start your blog",
+      "goal": "Read how real projects accept pull requests, review two fellows’ work, reply to feedback, and publish a short first post on DEV.to, Hashnode or Medium.",
       "tasks": [
+        {
+          "id": "read-prs",
+          "title": "Read two real open-source pull requests",
+          "why": "See what good looks like before you try it. Merged pull requests show how real maintainers want problems described, changed and tested.",
+          "links": [
+            ["Projects to look at (Week 3 list)", "week.html?w=3#projects"],
+            [
+              "Example: a small Kura Zetu docs change",
+              "https://github.com/shamash92/KuraZetu/pull/609"
+            ],
+            [
+              "freeCodeCamp: how to make your first pull request",
+              "https://www.freecodecamp.org/news/how-to-make-your-first-pull-request-on-github-3"
+            ]
+          ],
+          "steps": [
+            [
+              "Find two merged pull requests",
+              "Pick a project from the Week 3 list. In its Pull requests tab, search is:pr is:merged and choose two small ones, such as a docs or test change."
+            ],
+            [
+              "Read them in order",
+              "Read the linked issue, then the description, then Files changed, then the review comments."
+            ],
+            [
+              "Write five short notes for each",
+              "The problem in your words, what changed, how it was tested, why it got merged, and one thing you will copy in your own pull requests."
+            ]
+          ],
+          "doneWhen": "You have notes on two merged pull requests and can say why each one was accepted. Add one line about them to your Friday check-in.",
+          "time": "45 min"
+        },
+        {
+          "id": "two-reviews",
+          "title": "Review two fellows' pull requests",
+          "why": "Review is a way to try someone else's reasoning, not a vote on whether you like the change.",
+          "links": [
+            [
+              "Michael Lynch: giving constructive code reviews",
+              "https://mtlynch.io/human-code-reviews-1/"
+            ],
+            [
+              "GitHub: review proposed changes",
+              "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request"
+            ]
+          ],
+          "steps": [
+            [
+              "Choose two different fellows' PRs",
+              "Read each linked issue and the diff. Identify a case you can check independently."
+            ],
+            [
+              "Try the case and report it",
+              "State the input, what you saw and what you expected. Separate a blocking mismatch from an optional suggestion. Ask about unfamiliar code rather than approving blindly."
+            ],
+            [
+              "Submit both reviews",
+              "Finish pending comments using Submit review. Link each review, not just the list of open PRs."
+            ]
+          ],
+          "doneWhen": "Two distinct fellows' PRs each contain your submitted review and something the author can reproduce or answer.",
+          "time": "60 min"
+        },
+        {
+          "id": "respond",
+          "title": "Respond to review feedback",
+          "why": "The review thread should show why the final change looks the way it does.",
+          "links": [
+            [
+              "Incorporate feedback in your pull request",
+              "https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/incorporating-feedback-in-your-pull-request"
+            ]
+          ],
+          "steps": [
+            [
+              "Find one real discussion on your Week 1 PR",
+              "If nobody has reviewed it, ask another fellow to try a specific case. Don't invent a comment or an unnecessary change."
+            ],
+            [
+              "Reply with evidence",
+              "Push requested corrections to the same branch and rerun the check. If the suggestion doesn't fit, explain why and invite a second look. Link the commit or test result in your reply."
+            ]
+          ],
+          "doneWhen": "You have a link to an actual feedback thread with your response and the outcome.",
+          "time": "30 min"
+        },
+        {
+          "id": "blog-start",
+          "title": "Start your blog with a short first post",
+          "why": "Week 1 is still fresh: you remember what confused you and what clicked, which is exactly what makes a useful first post. Writing for the person one step behind you counts; nobody needs to be an expert.",
+          "links": [
+            [
+              "DEV Community: create an account and write",
+              "https://dev.to/enter"
+            ],
+            ["Hashnode: start a blog", "https://hashnode.com/"],
+            [
+              "Medium: write and publish your first story",
+              "https://help.medium.com/hc/en-us/articles/225168768-Writing-and-publishing-your-first-story"
+            ]
+          ],
+          "steps": [
+            [
+              "Choose one platform and set up your account",
+              "Pick DEV.to, Hashnode or Medium. Use the name you use on GitHub and add your GitHub link to your profile."
+            ],
+            [
+              "Write 300 to 400 words with the outline below",
+              "Use the outline as prompts and answer in your own words. Name real things: the error, the command, the file."
+            ],
+            [
+              "Publish and share the link",
+              "Publish it, open the public link in a private window, and add it to your Friday check-in."
+            ]
+          ],
+          "codeTitle": "Outline: answer each prompt in your own words",
+          "code": "Title: something specific to you, for example\n  \"What I learned making my first pull request\"\n\n1. Where I started: what I knew about Git before this week.\n2. What I did: the change, in one sentence, with a link to my PR.\n3. What confused me, and what made it click.\n4. One mistake I made and how I fixed it.\n5. One tip for someone doing this next week.",
+          "doneWhen": "Your first short post is published on DEV.to, Hashnode or Medium and opens from a signed-out browser.",
+          "time": "60 min"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Your group, work page, Datacom and an outside issue",
+      "goal": "Meet your group, publish your work page, start the Datacom simulation, and claim a small issue in an outside project.",
+      "showProjects": true,
+      "tasks": [
+        {
+          "id": "group",
+          "title": "Meet your group",
+          "why": "From this week you work in a group of five or six until demo day. Groups help you choose outside projects, review each other's fixes and build one demo together. Your pull requests and writing stay your own.",
+          "links": [
+            ["Where to find an outside issue", "week.html?w=3#projects"]
+          ],
+          "steps": [
+            [
+              "Meet for 20 minutes",
+              "Your group is announced on the weekly call. Agree a short time that works for everyone, including anyone in exams this week."
+            ],
+            [
+              "Share the issues you are looking at",
+              "Each person names one outside project and issue. Agree so no more than two or three of you pick the same project."
+            ],
+            [
+              "Agree how you will help each other",
+              "Choose where you will post questions and who reviews whose Week 4 fix."
+            ]
+          ],
+          "doneWhen": "You have met your group, shared the issue you plan to claim and agreed who reviews your Week 4 fix.",
+          "time": "30 min"
+        },
         {
           "id": "pages",
           "title": "Publish your work page",
-          "why": "One link where anyone can see your CS work. Keep the page simple: your effort this week belongs in the code fix, not the design.",
+          "why": "One link where anyone can see your CS work. Keep the page simple: your effort belongs in your real contributions, not the design.",
           "links": [
             [
               "GitHub Pages quickstart",
@@ -408,7 +556,7 @@
             ],
             [
               "Describe yourself and two projects",
-              "Write two sentences about yourself, then two CS projects (class projects count): the problem, what you built, the language and a link to the code. Add a Practice section for your Hodi pull requests."
+              "Write two sentences about yourself, then two CS projects (class projects count): the problem, what you built, the language and a link to the code. Add an Open source section for your pull requests and links to your social profiles and CV at the top."
             ],
             [
               "Publish and check it",
@@ -421,305 +569,9 @@
           "time": "60 min"
         },
         {
-          "id": "step-two-pr",
-          "title": "Choose an issue, fix it locally and open a PR",
-          "why": "You are working on hodifellows/fellows. Pick one issue you can explain, reproduce it on your computer, then make the smallest change that meets its acceptance criteria.",
-          "links": [
-            [
-              "Browse open fellows issues",
-              "https://github.com/hodifellows/fellows/issues"
-            ],
-            [
-              "Week 2 issue group (currently named Step 2 in GitHub)",
-              "https://github.com/hodifellows/fellows/milestone/2"
-            ],
-            [
-              "Contribution and assignment rules",
-              "https://github.com/hodifellows/fellows/blob/main/CONTRIBUTING.md"
-            ],
-            ["Return to the local setup guide", "week.html?w=1#local-setup"],
-            ["Write-up guide and PR outline", "week.html?w=2#fix-writeup"],
-            [
-              "Link a pull request to its issue",
-              "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue"
-            ],
-            [
-              "Review changes in a pull request",
-              "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests"
-            ]
-          ],
-          "steps": [
-            [
-              "Pick and claim one available issue",
-              "Browse the Week 2 issue group or agree a suitable issue with the lead. GitHub currently calls this milestone Step 2 and uses step-2 labels; those map to Week 2 here. Check for an assignee or an existing PR, comment 'I'd like to take this' with your proposed approach, and wait to be assigned. Keep one active issue per fellow; availability can change."
-            ],
-            [
-              "Start from a clean baseline",
-              "Finish or commit unrelated work before switching branches. Update main from hodifellows/fellows (use GitHub's Sync fork first if working in a fork), then create a fresh fix branch. Run the tests and build with the Week 1 commands. Reproduce the reported behaviour with a small fictional fixture or a browser action; save the exact before result."
-            ],
-            [
-              "Trace the problem and make the fix",
-              "Find the responsible file and function or template. Explain why the current behaviour happens before editing. Add or adapt a focused regression test, change only what the issue needs, and repeat the same check. For a visual change, rebuild and compare the same viewport and interaction before and after. Don't edit generated _site/ output or commit real profiles as test fixtures."
-            ],
-            [
-              "Push a reviewable pull request",
-              "Run python -m pytest -q and python scripts/build.py with your virtual-environment Python, then inspect the built page. Review git diff and stage only relevant source and tests. Push your branch and open a PR against hodifellows/fellows:main. Link your assigned issue with Closes #NUMBER, preserve the repository's template and include the detailed write-up below. Don't tick a test checkbox unless you ran it successfully."
-            ],
-            [
-              "Respond and bring it through merge",
-              "Request a groupmate review and then the lead review described in CONTRIBUTING. Push corrections to the same branch, rerun affected checks and update the write-up. Wait for the authorised merge; if you are blocked for more than an hour, comment with what you tried instead of silently abandoning the issue."
-            ],
-            [
-              "Review a groupmate's change",
-              "Try their fix or inspect its output. Submit a review naming what you checked, and keep the review link separately from your own PR."
-            ]
-          ],
-          "cohortLink": "practice",
-          "codeTitle": "After updating main: one issue, one branch (replace NUMBER and paths)",
-          "code": "git switch -c fix-NUMBER-short-description\n# Implement and test your change, then:\ngit status\ngit diff\ngit add -- path\\to\\changed-source path\\to\\changed-test\ngit diff --cached\ngit commit -m \"Fix the problem described in issue NUMBER\"\ngit push -u origin HEAD",
-          "tryIt": [
-            {
-              "do": "Open the Week 2 issue list and read three issues. For each write one line: who is affected, and how would I check it? Choose one with no assignee and no linked PR, then comment 'I'd like to take this. My plan: ...' and wait to be assigned. Expected: the issue shows you as assignee.",
-              "read": [
-                [
-                  "Contribution and assignment rules",
-                  "https://github.com/hodifellows/fellows/blob/main/CONTRIBUTING.md"
-                ]
-              ],
-              "use": [
-                [
-                  "Week 2 issue group",
-                  "https://github.com/hodifellows/fellows/milestone/2"
-                ]
-              ]
-            },
-            {
-              "do": "Run `git switch main`, `git pull`, then `git switch -c fix-NUMBER-short-description`. Run pytest and the build, then reproduce the problem and save the result: a screenshot of the card or the failing test line. Expected: you hold a 'before' result you can show a reviewer.",
-              "use": [
-                ["Back to the local setup guide", "week.html?w=1#local-setup"]
-              ]
-            },
-            {
-              "do": "Open the file you think is responsible. Prove your guess first, either with a failing pytest or a temporary `print`, then make the smallest change and run the same check again. Expected: the before result becomes a different after result, and `git diff` shows only the lines you meant."
-            },
-            {
-              "do": "Run pytest and the build one last time, then use the commands in the block below to commit and push. Open the PR against hodifellows/fellows, main, fill in the template and add `Closes #NUMBER`. Expected: the PR sidebar shows your issue and the checks start.",
-              "read": [
-                [
-                  "Linking a pull request to an issue",
-                  "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue"
-                ]
-              ],
-              "use": [
-                [
-                  "Open the detailed PR write-up guide",
-                  "week.html?w=2#fix-writeup"
-                ]
-              ]
-            },
-            {
-              "do": "Request a groupmate and then the lead as reviewers. When a comment arrives, push a fix to the same branch, rerun the check and reply with the result. Expected: the PR only shows Merged after an authorised merge. If you've waited an hour with no progress, comment with what you tried."
-            },
-            {
-              "do": "Open a groupmate's PR, run its branch or read the diff, and try one case. Submit a review that names the case, what you saw and what you expected. Copy the review link and keep it apart from your own PR link.",
-              "read": [
-                [
-                  "Reviewing changes in pull requests",
-                  "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests"
-                ]
-              ]
-            }
-          ],
-          "doneWhen": "Your Week 2 fellows PR shows Merged, links its assigned issue and contains your write-up. Keep a separate link to one peer review you submitted. A closed, unmerged PR is not a merge.",
-          "time": "2 hours"
-        },
-        {
-          "id": "fix-writeup",
-          "title": "Explain your fix in a detailed write-up",
-          "why": "The diff shows what changed; your write-up explains why. Put it in the PR description so a reviewer can follow your investigation and repeat your checks without having to ask you for missing details. This is separate from the Week 6 Medium story.",
-          "links": [
-            [
-              "Use the fellows pull request template",
-              "https://github.com/hodifellows/fellows/blob/main/.github/pull_request_template.md"
-            ],
-            [
-              "Example issue to reason about: sorting fellows",
-              "https://github.com/hodifellows/fellows/issues/3"
-            ],
-            [
-              "Format code, links and headings in GitHub Markdown",
-              "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax"
-            ]
-          ],
-          "steps": [
-            [
-              "Start with the problem and expected behaviour",
-              "Link the issue you actually chose. Describe who encounters the problem and what should happen instead. Include the smallest reproduction: inputs or browser actions, expected output and what you observed before the fix. For a new feature, describe the missing behaviour rather than inventing a bug."
-            ],
-            [
-              "Walk through your investigation",
-              "Name the files and functions or template sections you inspected. Explain the cause or missing implementation, the clues that led you there, and any approach you tried that did not work. For a sorting issue, useful questions are where order is decided and whether changing filenames changes the displayed order. This is an example, not a claim that you fixed issue #3."
-            ],
-            [
-              "Explain the change, not just the filename",
-              "Show a small relevant diff or code excerpt and explain how it changes the behaviour. Say why you chose that approach, one alternative you considered, and any trade-off or limit. Credit peer suggestions and say if you used any tools; you must be able to explain every submitted line."
-            ],
-            [
-              "Show before-and-after evidence",
-              "Record the exact test/build command, the fixture or browser action and the result you actually observed. Explain what the regression test protects and include an edge case. For sorting, think about mixed-case names and more than one cohort. A screenshot can support a UI change but is not a substitute for describing what was checked; remove private information."
-            ],
-            [
-              "Close with learning and honest status",
-              "Explain what review feedback changed, what remains out of scope and one thing you understand better now. Keep the issue, PR and relevant commit/test links together. Update the description after review so it describes the final code, and say open or awaiting review until the PR is really merged."
-            ]
-          ],
-          "codeTitle": "PR write-up outline: replace every prompt with your own evidence",
-          "code": "## What does this change?\nCloses #YOUR_ASSIGNED_ISSUE\nProblem and who it affects:\nExpected behaviour:\nBefore the fix (steps/input and actual result):\n\n## How did you do it? (in your own words)\nInvestigation: files/functions and what I found:\nCause or missing behaviour:\nMy change and why it works:\nAlternative considered and trade-off:\nHelp or tools used, and how I checked it:\n\n## How did you test it?\nExact commands and observed results:\nBefore/after example:\nRegression test or repeatable browser check:\nEdge case and remaining limits:\n\n## What I learned and current status\nReview feedback and changes made:\nIssue/PR/commit links:\nCurrent status and next action:\n\n# Keep the repository's test checkboxes and, when applicable,\n# its own-profile consent section. Never invent passing results.",
-          "tryIt": [
-            {
-              "do": "Open your PR, click the three dots > Edit on its description and paste the outline from the block below. Fill in only the first heading: link your issue, then write who hits the problem, what should happen and the exact steps to see it. Expected: someone who has never seen the issue can repeat your 'before' result.",
-              "read": [
-                [
-                  "The fellows pull request template",
-                  "https://github.com/hodifellows/fellows/blob/main/.github/pull_request_template.md"
-                ]
-              ]
-            },
-            {
-              "do": "Under 'How did you do it?' write the first file you opened, what you expected to find there, and one thing you ruled out or got wrong. Expected: it reads like a trail of clues, not a summary.",
-              "use": [
-                [
-                  "Example issue to reason about",
-                  "https://github.com/hodifellows/fellows/issues/3"
-                ]
-              ]
-            },
-            {
-              "do": "Paste a 3 to 8 line excerpt of your diff inside a fenced code block (three backticks on their own lines). Add two sentences: why this works, and one alternative you didn't choose. Expected: a reviewer understands the change without opening Files changed.",
-              "read": [
-                [
-                  "Basic writing and formatting syntax",
-                  "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax"
-                ]
-              ]
-            },
-            {
-              "do": "Under 'How did you test it?' paste the exact commands and the last line of their output, plus one edge case. If you add a screenshot, drag it into the box and check it shows nothing private. Expected: every number matches your terminal.",
-              "use": [
-                [
-                  "Attaching files and screenshots",
-                  "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/attaching-files"
-                ]
-              ]
-            },
-            {
-              "do": "Finish 'What I learned and current status'. After the review, click Edit again so the description matches the final code. Then ask a groupmate to explain your PR back to you in one minute. Expected: they get it right without asking you questions."
-            }
-          ],
-          "doneWhen": "Your PR description contains a specific problem, reproducible before/after evidence, a reasoned explanation of the fix, actual test results and an honest outcome. A groupmate can explain the change back to you after reading it.",
-          "time": "45 min"
-        }
-      ]
-    },
-    {
-      "number": 3,
-      "title": "Reviews and feedback",
-      "dates": "18–22 January",
-      "hours": "About 1.5 hours",
-      "light": true,
-      "lightNote": "Exam week: about 1.5 hours, no live session and nothing due on exam days. Do these whenever suits you this week.",
-      "goal": "Give two reviews your groupmates can act on, respond to feedback on your Week 2 pull request, and send a short check-in.",
-      "tasks": [
-        {
-          "id": "two-reviews",
-          "title": "Submit two reviews peers can act on",
-          "why": "Review is a way to try someone else's reasoning, not a vote on whether you like the change.",
-          "links": [
-            [
-              "Michael Lynch: giving constructive code reviews",
-              "https://mtlynch.io/human-code-reviews-1/"
-            ],
-            [
-              "GitHub: review proposed changes",
-              "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request"
-            ]
-          ],
-          "steps": [
-            [
-              "Choose two different peer PRs",
-              "Read each linked issue and the diff. Identify a case you can check independently."
-            ],
-            [
-              "Try the case and report it",
-              "State the input, what you saw and what you expected. Separate a blocking mismatch from an optional suggestion. Ask about unfamiliar code rather than approving blindly."
-            ],
-            [
-              "Submit both reviews",
-              "Finish pending comments using Submit review. Link each review, not just the list of open PRs."
-            ]
-          ],
-          "doneWhen": "Two distinct peer PRs each contain your submitted review and something the author can reproduce or answer.",
-          "time": "60 min"
-        },
-        {
-          "id": "respond",
-          "title": "Respond to review feedback",
-          "why": "The review thread should show why the final change looks the way it does.",
-          "links": [
-            [
-              "Incorporate feedback in your pull request",
-              "https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/incorporating-feedback-in-your-pull-request"
-            ]
-          ],
-          "steps": [
-            [
-              "Find one real discussion on your PR",
-              "If nobody has reviewed it, ask a groupmate to try a specific case. Don't invent a comment or an unnecessary change."
-            ],
-            [
-              "Reply with evidence",
-              "Push requested corrections to the same branch and rerun the check. If the suggestion doesn't fit, explain why and invite a second look. Link the commit or test result in your reply."
-            ]
-          ],
-          "doneWhen": "You have a link to an actual feedback thread with your response and the outcome.",
-          "time": "30 min"
-        },
-        {
-          "id": "checkin",
-          "title": "Send a two-minute check-in",
-          "time": "5 min",
-          "cohortLink": "checkin",
-          "why": "A short check-in halfway through helps the organisers adjust the next weeks and spot anyone who is stuck.",
-          "steps": [
-            [
-              "Open the check-in form",
-              "Use the link below. It asks what is going well, what is hard and whether exams are affecting your time."
-            ],
-            [
-              "Answer honestly",
-              "Being behind is normal in exam weeks. Saying so early is how you get help."
-            ]
-          ],
-          "doneWhen": "You submitted the check-in form.",
-          "links": [
-            ["Your group chat for questions", "https://github.com/hodifellows"]
-          ]
-        }
-      ]
-    },
-    {
-      "number": 4,
-      "title": "Datacom and choosing an outside issue",
-      "dates": "25–29 January",
-      "hours": "About 2 hours",
-      "light": true,
-      "lightNote": "Exam week: about 2 hours, no live session and nothing due on exam days. Both tasks can be done in short sessions.",
-      "goal": "Earn the Datacom certificate at your own pace, and find and claim a small issue in an outside open-source project for Week 5.",
-      "tasks": [
-        {
           "id": "datacom",
           "title": "Set up Datacom and earn the certificate",
-          "why": "Datacom's Forage simulation lets you practise taking a user's report, investigating software and explaining your work. It is a simulation, not employment or an internship.",
+          "why": "Datacom's Forage simulation lets you practise taking a user's report, investigating software and explaining your work. It is a simulation, not employment or an internship. Start it this week and finish at your own pace before Week 6.",
           "links": [
             [
               "Start here: Datacom Software Development on Forage",
@@ -801,21 +653,246 @@
             ],
             [
               "Confirm the scope",
-              "Explain the outcome you plan to test. If someone is already doing the work, select a different issue. Save the issue and claim discussion."
+              "Explain the outcome you plan to test. If someone is already doing the work, select a different issue. Save the issue and claim discussion. You have Week 4 to read the project and get it running before you make the change in Week 5."
             ]
           ],
           "doneWhen": "You have an outside issue URL and have claimed it according to that project's workflow.",
           "time": "45 min"
         }
-      ],
-      "showProjects": true
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Your first tested fix",
+      "goal": "Fix your assigned fellows issue with a test, explain your reasoning in the pull request, and get it merged.",
+      "tasks": [
+        {
+          "id": "step-two-pr",
+          "title": "Fix your assigned fellows issue with a test",
+          "why": "You are working on hodifellows/fellows. Each fellow is assigned one issue that suits them, labelled starter, standard or stretch. Reproduce it on your computer, then make the smallest change that meets its acceptance criteria.",
+          "links": [
+            [
+              "Issues assigned to you",
+              "https://github.com/hodifellows/fellows/issues/assigned/@me"
+            ],
+            [
+              "All open fellows issues",
+              "https://github.com/hodifellows/fellows/issues"
+            ],
+            [
+              "Contribution and assignment rules",
+              "https://github.com/hodifellows/fellows/blob/main/CONTRIBUTING.md"
+            ],
+            ["Return to the local setup guide", "week.html?w=1#local-setup"],
+            ["Write-up guide and PR outline", "week.html?w=4#fix-writeup"],
+            [
+              "Link a pull request to its issue",
+              "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue"
+            ],
+            [
+              "Review changes in a pull request",
+              "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests"
+            ]
+          ],
+          "steps": [
+            [
+              "Open your assigned issue",
+              "Your issue is assigned to you on GitHub and labelled starter, standard or stretch. Read it to the end, comment with your plan, and ask on the issue if anything is unclear. If you finish early, ask for a second issue."
+            ],
+            [
+              "Start from a clean baseline",
+              "Finish or commit unrelated work before switching branches. Update main from hodifellows/fellows (use GitHub's Sync fork first if working in a fork), then create a fresh fix branch. Run the tests and build with the Week 1 commands. Reproduce the reported behaviour with a small fictional fixture or a browser action; save the exact before result."
+            ],
+            [
+              "Trace the problem and make the fix",
+              "Find the responsible file and function or template. Explain why the current behaviour happens before editing. Add or adapt a focused regression test, change only what the issue needs, and repeat the same check. For a visual change, rebuild and compare the same viewport and interaction before and after. Don't edit generated _site/ output or commit real profiles as test fixtures."
+            ],
+            [
+              "Push a reviewable pull request",
+              "Run python -m pytest -q and python scripts/build.py with your virtual-environment Python, then inspect the built page. Review git diff and stage only relevant source and tests. Push your branch and open a PR against hodifellows/fellows:main. Link your assigned issue with Closes #NUMBER, preserve the repository's template and include the detailed write-up below. Don't tick a test checkbox unless you ran it successfully."
+            ],
+            [
+              "Respond and bring it through merge",
+              "Ask someone in your group to review and then the lead review described in CONTRIBUTING. Push corrections to the same branch, rerun affected checks and update the write-up. Wait for the authorised merge; if you are blocked for more than an hour, comment with what you tried instead of silently abandoning the issue."
+            ],
+            [
+              "Review a group member's change",
+              "Try their fix or inspect its output. Submit a review naming what you checked, and keep the review link separately from your own PR."
+            ]
+          ],
+          "cohortLink": "practice",
+          "codeTitle": "After updating main: one issue, one branch (replace NUMBER and paths)",
+          "code": "git switch -c fix-NUMBER-short-description\n# Implement and test your change, then:\ngit status\ngit diff\ngit add -- path\\to\\changed-source path\\to\\changed-test\ngit diff --cached\ngit commit -m \"Fix the problem described in issue NUMBER\"\ngit push -u origin HEAD",
+          "tryIt": [
+            {
+              "do": "Open the issues assigned to you. Read yours and write one line: who is affected, and how would I check it? Then comment 'My plan: ...' on the issue. Expected: the issue shows you as assignee and your plan is posted.",
+              "read": [
+                [
+                  "Contribution and assignment rules",
+                  "https://github.com/hodifellows/fellows/blob/main/CONTRIBUTING.md"
+                ]
+              ],
+              "use": [
+                [
+                  "Issues assigned to you",
+                  "https://github.com/hodifellows/fellows/issues/assigned/@me"
+                ]
+              ]
+            },
+            {
+              "do": "Run `git switch main`, `git pull`, then `git switch -c fix-NUMBER-short-description`. Run pytest and the build, then reproduce the problem and save the result: a screenshot of the card or the failing test line. Expected: you hold a 'before' result you can show a reviewer.",
+              "use": [
+                ["Back to the local setup guide", "week.html?w=1#local-setup"]
+              ]
+            },
+            {
+              "do": "Open the file you think is responsible. Prove your guess first, either with a failing pytest or a temporary `print`, then make the smallest change and run the same check again. Expected: the before result becomes a different after result, and `git diff` shows only the lines you meant."
+            },
+            {
+              "do": "Run pytest and the build one last time, then use the commands in the block below to commit and push. Open the PR against hodifellows/fellows, main, fill in the template and add `Closes #NUMBER`. Expected: the PR sidebar shows your issue and the checks start.",
+              "read": [
+                [
+                  "Linking a pull request to an issue",
+                  "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue"
+                ]
+              ],
+              "use": [
+                [
+                  "Open the detailed PR write-up guide",
+                  "week.html?w=4#fix-writeup"
+                ]
+              ]
+            },
+            {
+              "do": "Request a group member and then the lead as reviewers. When a comment arrives, push a fix to the same branch, rerun the check and reply with the result. Expected: the PR only shows Merged after an authorised merge. If you've waited an hour with no progress, comment with what you tried."
+            },
+            {
+              "do": "Open a group member's PR, run its branch or read the diff, and try one case. Submit a review that names the case, what you saw and what you expected. Copy the review link and keep it apart from your own PR link.",
+              "read": [
+                [
+                  "Reviewing changes in pull requests",
+                  "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests"
+                ]
+              ]
+            }
+          ],
+          "doneWhen": "Your Week 4 fellows PR shows Merged, links your assigned issue, includes a test and contains your write-up. Keep a separate link to one review you gave a group member.",
+          "time": "2 hours"
+        },
+        {
+          "id": "fix-writeup",
+          "title": "Explain your fix in a detailed write-up",
+          "why": "The diff shows what changed; your write-up explains why. Put it in the PR description so a reviewer can follow your investigation and repeat your checks without having to ask you for missing details. This is separate from your Week 6 story.",
+          "links": [
+            [
+              "Use the fellows pull request template",
+              "https://github.com/hodifellows/fellows/blob/main/.github/pull_request_template.md"
+            ],
+            [
+              "Example issue to reason about: sorting fellows",
+              "https://github.com/hodifellows/fellows/issues/3"
+            ],
+            [
+              "Format code, links and headings in GitHub Markdown",
+              "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax"
+            ]
+          ],
+          "steps": [
+            [
+              "Start with the problem and expected behaviour",
+              "Link the issue you actually chose. Describe who encounters the problem and what should happen instead. Include the smallest reproduction: inputs or browser actions, expected output and what you observed before the fix. For a new feature, describe the missing behaviour rather than inventing a bug."
+            ],
+            [
+              "Walk through your investigation",
+              "Name the files and functions or template sections you inspected. Explain the cause or missing implementation, the clues that led you there, and any approach you tried that did not work. For a sorting issue, useful questions are where order is decided and whether changing filenames changes the displayed order. This is an example, not a claim that you fixed issue #3."
+            ],
+            [
+              "Explain the change, not just the filename",
+              "Show a small relevant diff or code excerpt and explain how it changes the behaviour. Say why you chose that approach, one alternative you considered, and any trade-off or limit. Credit peer suggestions and say if you used any tools; you must be able to explain every submitted line."
+            ],
+            [
+              "Show before-and-after evidence",
+              "Record the exact test/build command, the fixture or browser action and the result you actually observed. Explain what the regression test protects and include an edge case. For sorting, think about mixed-case names and more than one cohort. A screenshot can support a UI change but is not a substitute for describing what was checked; remove private information."
+            ],
+            [
+              "Close with learning and honest status",
+              "Explain what review feedback changed, what remains out of scope and one thing you understand better now. Keep the issue, PR and relevant commit/test links together. Update the description after review so it describes the final code, and say open or awaiting review until the PR is really merged."
+            ]
+          ],
+          "codeTitle": "PR write-up outline: replace every prompt with your own evidence",
+          "code": "## What does this change?\nCloses #YOUR_ASSIGNED_ISSUE\nProblem and who it affects:\nExpected behaviour:\nBefore the fix (steps/input and actual result):\n\n## How did you do it? (in your own words)\nInvestigation: files/functions and what I found:\nCause or missing behaviour:\nMy change and why it works:\nAlternative considered and trade-off:\nHelp or tools used, and how I checked it:\n\n## How did you test it?\nExact commands and observed results:\nBefore/after example:\nRegression test or repeatable browser check:\nEdge case and remaining limits:\n\n## What I learned and current status\nReview feedback and changes made:\nIssue/PR/commit links:\nCurrent status and next action:\n\n# Keep the repository's test checkboxes and, when applicable,\n# its own-profile consent section. Never invent passing results.",
+          "tryIt": [
+            {
+              "do": "Open your PR, click the three dots > Edit on its description and paste the outline from the block below. Fill in only the first heading: link your issue, then write who hits the problem, what should happen and the exact steps to see it. Expected: someone who has never seen the issue can repeat your 'before' result.",
+              "read": [
+                [
+                  "The fellows pull request template",
+                  "https://github.com/hodifellows/fellows/blob/main/.github/pull_request_template.md"
+                ]
+              ]
+            },
+            {
+              "do": "Under 'How did you do it?' write the first file you opened, what you expected to find there, and one thing you ruled out or got wrong. Expected: it reads like a trail of clues, not a summary.",
+              "use": [
+                [
+                  "Example issue to reason about",
+                  "https://github.com/hodifellows/fellows/issues/3"
+                ]
+              ]
+            },
+            {
+              "do": "Paste a 3 to 8 line excerpt of your diff inside a fenced code block (three backticks on their own lines). Add two sentences: why this works, and one alternative you didn't choose. Expected: a reviewer understands the change without opening Files changed.",
+              "read": [
+                [
+                  "Basic writing and formatting syntax",
+                  "https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax"
+                ]
+              ]
+            },
+            {
+              "do": "Under 'How did you test it?' paste the exact commands and the last line of their output, plus one edge case. If you add a screenshot, drag it into the box and check it shows nothing private. Expected: every number matches your terminal.",
+              "use": [
+                [
+                  "Attaching files and screenshots",
+                  "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/attaching-files"
+                ]
+              ]
+            },
+            {
+              "do": "Finish 'What I learned and current status'. After the review, click Edit again so the description matches the final code. Then ask a group member to explain your PR back to you in one minute. Expected: they get it right without asking you questions."
+            }
+          ],
+          "doneWhen": "Your PR description contains a specific problem, reproducible before/after evidence, a reasoned explanation of the fix, actual test results and an honest outcome. A group member can explain the change back to you after reading it.",
+          "time": "45 min"
+        },
+        {
+          "id": "fix-post",
+          "kind": "optional",
+          "title": "Optional: a short blog post about your fix",
+          "why": "Your PR write-up already holds the problem, cause, change and evidence. Turning it into 300 to 400 words for a newcomer is mostly polishing, and it makes Week 6 lighter.",
+          "links": [
+            ["Write-up guide and PR outline", "week.html?w=4#fix-writeup"]
+          ],
+          "steps": [
+            [
+              "Start from your PR write-up",
+              "Keep the problem, the clue that helped and the before-and-after. Cut the template headings."
+            ],
+            [
+              "Write for someone one step behind you",
+              "Explain any jargon in everyday words and link your PR. Publish on the same blog as your Week 2 post."
+            ]
+          ],
+          "doneWhen": "If you chose to write it, your post is published and links your merged PR.",
+          "time": "45 min"
+        }
+      ]
     },
     {
       "number": 5,
       "title": "Real open source",
-      "dates": "1–5 February",
-      "hours": "About 4 hours",
       "goal": "Run the outside project, make your change and open a pull request for its maintainers. Record it on the fellows page.",
+      "showProjects": true,
       "tasks": [
         {
           "id": "upstream-pr",
@@ -838,7 +915,7 @@
             ],
             [
               "Make the change on a branch",
-              "Reproduce the issue or find the unclear passage. Change the minimum needed and repeat the same check. If setup fails, ask in the project's help channel with the command and a sanitised error message."
+              "Reproduce the issue or find the unclear passage. Change the minimum needed and repeat the same check. If setup fails, ask in the project's help channel with the command and a sanitised error message. Someone in your group working on the same project can help you get it running."
             ],
             [
               "Target the original project",
@@ -871,16 +948,56 @@
           "cohortLink": "practice",
           "doneWhen": "You have two different PR URLs: the outside project's PR and the cohort PR updating your fellows entry.",
           "time": "45 min"
+        },
+        {
+          "id": "testimonial",
+          "kind": "optional",
+          "title": "Add a testimonial only if you agree",
+          "why": "Hodi collects short testimonials in Week 5. Feedback for organisers is private; a testimonial is public, separate and entirely your choice.",
+          "links": [
+            [
+              "See what a public GitHub repository exposes",
+              "https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories"
+            ]
+          ],
+          "steps": [
+            [
+              "Decide before editing",
+              "If you decline or are unsure, skip this task. No quote, consent flag, explanation or public PR is needed. Never commit an unapproved draft, even with consent set to false."
+            ],
+            [
+              "Only if you opt in",
+              "Write your own short quote, check its exact public wording and preview your own entry. Add the quote and consent: true together according to the repository's format. Don't consent on anyone else's behalf. Your testimonial appears on hodifellows.com/fellows only once your pull request is merged."
+            ]
+          ],
+          "doneWhen": "If you chose to publish, your profile shows only your approved text with consent: true. Skipping has exactly the same completion outcome.",
+          "time": "10 min"
+        },
+        {
+          "id": "story-outline",
+          "kind": "optional",
+          "title": "Optional: outline your Week 6 story",
+          "why": "Five bullet points written while the work is fresh save an hour next week.",
+          "links": [["The Week 6 story guide", "week.html?w=6#article"]],
+          "steps": [
+            [
+              "Note the scene and the clue",
+              "Who uses the project, what went wrong, and the clue that led you to the cause."
+            ],
+            [
+              "Note the change and the ending",
+              "Your before-and-after, how you tested it, and the PR's honest status."
+            ]
+          ],
+          "doneWhen": "If you chose to, you have a five-line outline saved in your notes.",
+          "time": "15 min"
         }
-      ],
-      "showProjects": true
+      ]
     },
     {
       "number": 6,
       "title": "Ship, write and show",
-      "dates": "8–12 February",
-      "hours": "About 5 hours",
-      "goal": "Follow up on your outside pull request, tell its story on Medium, update your page, then give your group's five-minute demo on Friday 12 February and share it on LinkedIn.",
+      "goal": "Follow up on your outside pull request, tell its story, update your work page and CV, give your group’s demo, and post about it on LinkedIn.",
       "tasks": [
         {
           "id": "follow-up",
@@ -907,7 +1024,7 @@
         },
         {
           "id": "article",
-          "title": "Tell the story of your own PR on Medium",
+          "title": "Tell the story of your outside PR",
           "why": "Imagine explaining the project to a friend on the ride home. Start with the person who uses it and the thing that went wrong, not the name of a framework. A small, specific story is more interesting than a generic Git tutorial.",
           "links": [
             [
@@ -915,15 +1032,15 @@
               "https://medium.com/@kaibalyamohanty1221/from-gsoc-aspirant-to-open-source-contributor-my-first-kubeflow-pull-request-abe13f02b784"
             ],
             [
-              "Medium: write and publish your first story",
-              "https://help.medium.com/hc/en-us/articles/225168768-Writing-and-publishing-your-first-story"
-            ],
-            [
               "A reader-first guide to technical writing",
               "https://developers.google.com/tech-writing/one"
             ]
           ],
           "steps": [
+            [
+              "Pick a specific title",
+              "Name the project, the error or the tool. 'How I fixed a bug' is forgettable; a title only you could write makes people click."
+            ],
             [
               "Open with a scene from the real project",
               "Who uses it and what were they trying to do? If your PR fixed a misleading link, a possible opening is: 'I clicked Start and landed at a dead end.' Use a moment from your own investigation, not this example as a claim."
@@ -942,15 +1059,17 @@
             ],
             [
               "Publish for a curious newcomer",
-              "Read the draft aloud or let a groupmate unfamiliar with the project try it. Publish the finished story on Medium and check the reader URL, not the editor or draft link."
+              "Read the draft aloud or let a group member unfamiliar with the project try it. Publish the finished story on DEV.to, Hashnode or Medium, the same blog as your Week 2 post, and check the reader URL, not the editor or draft link."
             ]
           ],
-          "doneWhen": "Your published Medium story explains the actual outside project and your PR in your own words, links the issue and PR, and shows the check and current outcome.",
-          "time": "2 hours"
+          "doneWhen": "Your published story on DEV.to, Hashnode or Medium explains the outside project and your PR in your own words, links the issue and PR, and shows the check and current outcome.",
+          "time": "2 hours",
+          "code": "1. A scene: who the project helps, and what was wrong.\n2. Investigating: the clue that helped, and a wrong turn.\n3. The change: a small before and after, and how I tested it.\n4. The ending: links to the project, issue and PR; honest status;\n   what I'd do differently.",
+          "codeTitle": "Story outline: four parts, your own words"
         },
         {
           "id": "portfolio-update",
-          "title": "Add the contribution and story to your portfolio",
+          "title": "Add the contribution and story to your work page",
           "why": "A reader should be able to move from a one-sentence introduction to the evidence or to the longer story.",
           "links": [
             [
@@ -965,11 +1084,42 @@
             ],
             [
               "Connect the evidence",
-              "Link the issue, outside PR and published Medium article with descriptive link text. Push and test all three from the live portfolio in a signed-out browser."
+              "Link the issue, outside PR and published story with descriptive link text. Push and test all three from the live portfolio in a signed-out browser."
             ]
           ],
           "doneWhen": "Your live portfolio shows your contributions and opens the published story, outside issue and PR.",
           "time": "20 min"
+        },
+        {
+          "id": "cv",
+          "title": "Update your CV with your contributions",
+          "why": "Recruiters read a CV in seconds. One line with a real project, a real result and a link beats a list of tools.",
+          "links": [
+            [
+              "freeCodeCamp: build your developer résumé without job experience",
+              "https://www.freecodecamp.org/news/build-your-developer-resume-without-job-experience/"
+            ],
+            [
+              "Your Datacom simulation (for the resume line)",
+              "https://www.theforage.com/simulations/datacom/software-development-l47g"
+            ]
+          ],
+          "steps": [
+            [
+              "Add an Open source section",
+              "One line per contribution: what you did, in which project, and the result. For example: 'Fixed card sorting in the Hodi Fellows page; added a regression test (merged).' Use the PR's real status."
+            ],
+            [
+              "Add the Datacom job simulation",
+              "List it as a job simulation, not a job or internship, and use the summary Forage gives you."
+            ],
+            [
+              "Link it and check it",
+              "Save a PDF, link it from the top of your work page, and open it on a phone."
+            ]
+          ],
+          "doneWhen": "Your CV lists your contributions with honest status and is linked from your work page.",
+          "time": "45 min"
         },
         {
           "id": "demo",
@@ -1000,26 +1150,36 @@
         },
         {
           "id": "linkedin",
-          "title": "Publish one LinkedIn post",
-          "why": "A short, specific account of your contribution lets other learners follow the work.",
+          "title": "Publish your final LinkedIn post",
+          "why": "One strong post with real links reads better than several thin ones. It is about what you built, with a short thank-you to Hodi Fellows. It is also your reflection for the certificate.",
           "links": [
             [
               "Open LinkedIn to write your post",
               "https://www.linkedin.com/feed/"
+            ],
+            [
+              "Hodi Fellows on LinkedIn (to tag)",
+              "https://www.linkedin.com/company/hodi-fellows"
             ]
           ],
           "steps": [
             [
-              "Write about your part",
-              "Name the project, the problem and one thing you learned. Link your portfolio, article or outside PR; distinguish an open PR from a merged one."
+              "Write a first line that hooks",
+              "One sentence on what you did, in plain words."
             ],
             [
-              "Publish and check",
-              "Credit collaborators without tagging people who don't want publicity. Check your post's audience and copy the published post link."
+              "Add three or four short lines",
+              "The real thing you contributed (name the project), one skill you learned, and one thing that surprised you. Never call an open PR merged."
+            ],
+            [
+              "Link the work and give thanks",
+              "Link your story, your PR and your work page. Thank your group and the project's maintainers, and tag Hodi Fellows. Don't tag people without asking."
             ]
           ],
-          "doneWhen": "One published LinkedIn post describes your own contribution and points readers to the work.",
-          "time": "20 min"
+          "codeTitle": "Outline: structure only, your own words",
+          "code": "Line 1: what I did, in plain words.\n- The real thing I contributed (project name)\n- One skill I learned\n- One thing that surprised me\nLinks: my story, my PR, my work page.\nThanks: my group, the maintainers, @Hodi Fellows.",
+          "doneWhen": "Your published post describes your own contribution, links the work and tags Hodi Fellows. Share the post link in your Friday check-in.",
+          "time": "30 min"
         },
         {
           "id": "survey",
@@ -1039,35 +1199,11 @@
           ],
           "doneWhen": "You submitted the real feedback survey. A missing link or a local tick does not send feedback.",
           "time": "10 min"
-        },
-        {
-          "id": "testimonial",
-          "kind": "optional",
-          "title": "Add a testimonial only if you agree",
-          "why": "Feedback for organisers is private. A profile testimonial is public, separate and entirely your choice.",
-          "links": [
-            [
-              "See what a public GitHub repository exposes",
-              "https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories"
-            ]
-          ],
-          "steps": [
-            [
-              "Decide before editing",
-              "If you decline or are unsure, skip this task. No quote, consent flag, explanation or public PR is needed. Never commit an unapproved draft, even with consent set to false."
-            ],
-            [
-              "Only if you opt in",
-              "Write your own short quote, check its exact public wording and preview your own entry. Add the quote and consent: true together according to the repository's format. Don't consent on anyone else's behalf. Your testimonial appears on hodifellows.com/fellows only once your pull request is merged."
-            ]
-          ],
-          "doneWhen": "If you chose to publish, your profile shows only your approved text with consent: true. Skipping has exactly the same completion outcome.",
-          "time": "10 min"
         }
       ]
     }
   ],
-  "completion": "You complete Hodi Fellows when you have: your Week 1 pull request and review, a fellows-page fix with a test, two reviews, a pull request to an outside project (merged or not), your Medium story and your group's demo.",
+  "completion": "You complete Hodi Fellows when you have: your Week 1 pull request and review, two reviews, a short first blog post, a merged fellows fix with a test, a pull request to an outside project (merged or not), your published story, your group's demo and your final LinkedIn post.",
   "workRule": "Submit your own work: you must be able to explain every line, and say in your pull request if you used any tools.",
   "projects": [
     {
@@ -1229,5 +1365,31 @@
       "note": "Issues live on Jira, not GitHub. You need an OpenMRS ID and must request ticket access first, which can take days, so start in Week 4. Look for unassigned 'intro' tickets."
     }
   ],
-  "projectsIntro": "These projects had unassigned beginner issues on 19 December 2026, and some issues to look at are linked below. Issues get taken quickly: open the issue, check nobody has claimed it or opened a pull request, read the contributing guide, and comment before you start. Agree with your group so no more than two or three fellows pick the same project. A project not on this list is fine too, if you can run it."
+  "projectsIntro": "These projects had unassigned beginner issues on 19 December 2026, and some issues to look at are linked below. Issues get taken quickly: open the issue, check nobody has claimed it or opened a pull request, read the contributing guide, and comment before you start. Agree with your group so no more than two or three fellows pick the same project. A project not on this list is fine too, if you can run it.",
+  "warmup": {
+    "title": "Week 0: optional warm-up",
+    "intro": "For the week before Week 1, about two hours. Nothing is checked; it just makes the first week smoother.",
+    "items": [
+      [
+        "Get the GitHub Student Developer Pack",
+        "Use your university email so you get Codespaces and other free tools.",
+        "https://education.github.com/pack"
+      ],
+      [
+        "Install Git and Python, or use Codespaces",
+        "If your laptop struggles, Codespaces runs everything in the browser.",
+        "https://docs.github.com/en/codespaces/getting-started/quickstart"
+      ],
+      [
+        "Watch a Git and GitHub crash course",
+        "freeCodeCamp's beginner course, about an hour.",
+        "https://www.youtube.com/watch?v=RGOj5yH7evk"
+      ],
+      [
+        "Check your laptop and internet",
+        "Make sure you can join an evening video call and download a project."
+      ]
+    ]
+  },
+  "fridayNote": "Every Friday: send the two-minute check-in form. You get a copy of your answers by email."
 }

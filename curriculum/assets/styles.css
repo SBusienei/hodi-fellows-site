@@ -653,7 +653,7 @@ a svg {
   margin: 0;
   height: 5px;
 }
-#handin-link {
+#checkin-link {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
@@ -1440,4 +1440,22 @@ aside a {
 .project-starters li {
   margin: 0.3rem 0;
   overflow-wrap: anywhere;
+}
+.warmup-card {
+  margin-bottom: 20px;
+  background: var(--white);
+}
+.warmup-list {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+.warmup-list li {
+  margin: 6px 0;
+}
+.friday-card {
+  margin-top: 20px;
+  background: var(--white);
+}
+.friday-card h2 {
+  margin-top: 0;
 }

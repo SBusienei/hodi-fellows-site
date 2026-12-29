@@ -1,6 +1,5 @@
 import { icon } from "./icons.js";
 import { createElement as el, createExternalLink } from "./ui.js";
-import { handins, renderHandin } from "./handin-form.js";
 
 const $ = (id) => document.getElementById(id);
 const storageKey = "hodi-fellows-cohort:steps:ticks:v1";
@@ -38,12 +37,8 @@ function readTicks() {
 }
 const count = (step) =>
   core(step).filter((task) => ticks[`${step.number}-${task.id}`]).length;
-const handinDue = (step) =>
-  Boolean(handins[step.number]) && ticks[`${step.number}-handin`] !== true;
 const firstUnfinished = () =>
-  course.steps.find(
-    (step) => count(step) < core(step).length || handinDue(step),
-  );
+  course.steps.find((step) => count(step) < core(step).length);
 
 function link(text, url, className = "") {
   const anchor = el("a", className, text);
@@ -53,8 +48,7 @@ function link(text, url, className = "") {
 function stepStatus(step) {
   const first = firstUnfinished();
   if (first && step.number > first.number) return "Read ahead";
-  if (count(step) === core(step).length)
-    return handinDue(step) ? "Hand-in due" : "Complete";
+  if (count(step) === core(step).length) return "Complete";
   return count(step) ? "In progress" : "Ready to start";
 }
 function updateProgress() {
@@ -62,7 +56,6 @@ function updateProgress() {
   const locked = first && current.number > first.number;
   const total = core(current).length;
   const done = count(current);
-  const handinDone = !handinDue(current);
   $("progress-count").textContent = `${done} / ${total}`;
   $("progress-bar").max = total;
   $("progress-bar").value = done;
@@ -70,11 +63,9 @@ function updateProgress() {
     ? `Reading ahead · Finish Week ${first.number} first.`
     : done < total
       ? ""
-      : !handinDone
-        ? "Hand-in check due"
-        : current.number === course.steps.length
-          ? "All six weeks complete on this browser."
-          : `Week ${current.number + 1} unlocked.`;
+      : current.number === course.steps.length
+        ? "All six weeks complete on this browser."
+        : `Week ${current.number + 1} unlocked.`;
   document.querySelectorAll(".tick").forEach((tick) => {
     const completed = ticks[tick.dataset.key] === true;
     tick.disabled = Boolean(locked);
@@ -84,7 +75,7 @@ function updateProgress() {
   if (current.number < course.steps.length) {
     const next = course.steps[current.number];
     $("next").textContent =
-      `${done === total && handinDone && !locked ? "Continue" : "Preview"}: Week ${next.number}, ${next.title}`;
+      `${done === total && !locked ? "Continue" : "Preview"}: Week ${next.number}, ${next.title}`;
   }
 }
 
@@ -121,8 +112,6 @@ function renderTask(task, initiallyOpen) {
     tick.innerHTML = icon("check");
     tick.addEventListener("click", () => {
       ticks[tick.dataset.key] = !ticks[tick.dataset.key];
-      if (!ticks[tick.dataset.key] && handins[current.number])
-        ticks[`${current.number}-handin`] = false;
       updateProgress();
       saveTicks();
     });
@@ -357,11 +346,40 @@ function projectList() {
   section.append(list);
   return section;
 }
+function warmupCard() {
+  const { title, intro, items } = course.warmup;
+  const section = el("section", "card warmup-card");
+  section.id = "week-0";
+  section.append(el("span", "eyebrow", "Before Week 1 · Optional"));
+  section.append(el("h2", "", title), el("p", "", intro));
+  const list = el("ul", "warmup-list");
+  for (const [name, detail, url] of items) {
+    const item = el("li");
+    item.append(url ? createExternalLink(name, url) : el("strong", "", name));
+    item.append(el("span", "", ` ${detail}`));
+    list.append(item);
+  }
+  section.append(list);
+  return section;
+}
+function fridayCheckin() {
+  const section = el("section", "card friday-card");
+  section.id = "friday";
+  section.append(el("h2", "", "Friday check-in"));
+  section.append(el("p", "", course.fridayNote));
+  const { label, url } = course.cohortLinks.checkin;
+  section.append(
+    url
+      ? createExternalLink(label, url)
+      : el("p", "unavailable", `${label}: ask the organiser for the link.`),
+  );
+  return section;
+}
 function overview() {
   $("step-label").textContent = "Fellows curriculum";
   $("step-title").textContent = "Your learning path";
   $("step-goal").textContent =
-    "Six weeks, 4 January to 12 February, from your first pull request to a five-minute group demo. Weeks 3 and 4 are light because of exams.";
+    "Six weeks, from your first pull request to a five-minute group demo. You work on your own in Weeks 1 and 2, then in a group from Week 3.";
   document.title = "Curriculum | Hodi Fellows";
   const cards = el("ol", "roadmap-grid");
   for (const step of course.steps) {
@@ -375,7 +393,9 @@ function overview() {
     item.append(card);
     cards.append(item);
   }
-  $("roadmap").replaceChildren(cards);
+  $("roadmap").replaceChildren();
+  if (course.warmup) $("roadmap").append(warmupCard());
+  $("roadmap").append(cards);
   if (course.completion)
     $("roadmap").append(el("p", "notice", course.completion));
   $("roadmap").hidden = false;
@@ -386,8 +406,6 @@ function detail() {
   $("step-label").textContent = `Week ${number} of ${course.steps.length}`;
   $("step-title").textContent = title;
   $("step-goal").textContent = goal;
-  if (current.light && current.lightNote)
-    $("guides").append(el("p", "notice light-note", current.lightNote));
   const initial =
     tasks.find((task) => `#${task.id}` === location.hash) ?? tasks[0];
   for (const [kind, heading] of [
@@ -404,25 +422,11 @@ function detail() {
   }
   if (current.showProjects && course.projects?.length)
     $("guides").append(projectList());
-  $("handin-link").hidden = !handins[number];
   if (current.shareNote)
     $("guides").append(el("p", "notice", current.shareNote));
   if (course.workRule)
     $("guides").append(el("p", "work-rule", course.workRule));
-  if (handins[number]) {
-    const first = firstUnfinished();
-    $("guides").append(
-      renderHandin(number, {
-        isReady: !handinDue(current),
-        disabled: Boolean(first && number > first.number),
-        onReady: (ready) => {
-          ticks[`${number}-handin`] = ready;
-          saveTicks();
-          updateProgress();
-        },
-      }),
-    );
-  }
+  if (course.fridayNote) $("guides").append(fridayCheckin());
   $("progress").hidden = false;
   $("week-intro").hidden = number !== 1;
   $("week-intro").replaceChildren();
